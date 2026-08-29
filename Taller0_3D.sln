@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fps.AI", "fps.AI.csproj", "{54759A16-2430-5F66-C5F4-609CBA8E53E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.FPS.Tutorials", "Unity.FPS.Tutorials.csproj", "{817BA0F0-1C9D-1A9D-8E74-B5FC6B90219D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fps.Gameplay", "fps.Gameplay.csproj", "{4AE2A92E-F633-9729-FB71-4A864BDA33F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fps.UI", "fps.UI.csproj", "{DD18EAB1-920E-B5D2-A3A8-AC2FB95C4BF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NavMeshComponents", "NavMeshComponents.csproj", "{02421815-8D34-30E2-4E42-54C1709258B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Microgame.Tutorials", "Unity.Microgame.Tutorials.csproj", "{71295BCD-53E2-119B-9313-C05239139734}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NavMeshComponentsEditor", "NavMeshComponentsEditor.csproj", "{62652610-067A-C26B-1D1B-E12EB223AF62}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fps.Game", "fps.Game.csproj", "{81913E36-6E59-1F96-2928-00808DFA0DE1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{54759A16-2430-5F66-C5F4-609CBA8E53E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54759A16-2430-5F66-C5F4-609CBA8E53E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54759A16-2430-5F66-C5F4-609CBA8E53E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54759A16-2430-5F66-C5F4-609CBA8E53E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{817BA0F0-1C9D-1A9D-8E74-B5FC6B90219D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{817BA0F0-1C9D-1A9D-8E74-B5FC6B90219D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{817BA0F0-1C9D-1A9D-8E74-B5FC6B90219D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{817BA0F0-1C9D-1A9D-8E74-B5FC6B90219D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AE2A92E-F633-9729-FB71-4A864BDA33F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AE2A92E-F633-9729-FB71-4A864BDA33F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AE2A92E-F633-9729-FB71-4A864BDA33F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AE2A92E-F633-9729-FB71-4A864BDA33F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD18EAB1-920E-B5D2-A3A8-AC2FB95C4BF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD18EAB1-920E-B5D2-A3A8-AC2FB95C4BF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD18EAB1-920E-B5D2-A3A8-AC2FB95C4BF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD18EAB1-920E-B5D2-A3A8-AC2FB95C4BF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02421815-8D34-30E2-4E42-54C1709258B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02421815-8D34-30E2-4E42-54C1709258B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02421815-8D34-30E2-4E42-54C1709258B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02421815-8D34-30E2-4E42-54C1709258B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71295BCD-53E2-119B-9313-C05239139734}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71295BCD-53E2-119B-9313-C05239139734}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71295BCD-53E2-119B-9313-C05239139734}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71295BCD-53E2-119B-9313-C05239139734}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62652610-067A-C26B-1D1B-E12EB223AF62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62652610-067A-C26B-1D1B-E12EB223AF62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62652610-067A-C26B-1D1B-E12EB223AF62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62652610-067A-C26B-1D1B-E12EB223AF62}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81913E36-6E59-1F96-2928-00808DFA0DE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81913E36-6E59-1F96-2928-00808DFA0DE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81913E36-6E59-1F96-2928-00808DFA0DE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81913E36-6E59-1F96-2928-00808DFA0DE1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
